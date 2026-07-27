@@ -29,7 +29,7 @@ Kalshi had lower median price impact among completed $1,000 fills in this panel.
 These findings apply only to the stated product, window, checkpoints, side, and
 execution rule.
 
-## Quickstart: reproduce the published result
+## Install and reproduce the published result
 
 Requirements: Node.js 22 or later. There are no package dependencies, API keys,
 database credentials, or network calls.
@@ -52,6 +52,14 @@ places and depth to two decimals. The verifier therefore uses the published
 displayed depth to classify full fills and applies only the corresponding
 bounded rounding tolerance when checking medians. Counts, rates, intervals,
 row count, and the source checksum are verified exactly.
+
+## Use the dataset
+
+Start with `data/summary.csv` for the four-venue leaderboard or
+`data/lifecycle.csv` for observation-level analysis. The complete
+`data/benchmark.json` artifact includes confidence intervals and hourly
+aggregates. Every release keeps its files immutable so analyses can cite a
+specific version and checksum.
 
 ## Repository contents
 

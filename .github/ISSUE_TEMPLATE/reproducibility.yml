@@ -1,0 +1,35 @@
+name: Reproducibility problem
+description: Report a failure while verifying the published artifacts.
+title: "[Reproduction]: "
+labels:
+  - reproducibility
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Benchmark version
+      placeholder: v2.0.0
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: v22.x
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Verifier output
+      description: Paste the complete npm test output without credentials.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and steps
+      description: Include your operating system, checkout method, and exact steps.
+    validations:
+      required: true

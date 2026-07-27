@@ -1,0 +1,40 @@
+name: Research correction
+description: Report a possible data, methods, citation, or interpretation error.
+title: "[Correction]: "
+labels:
+  - correction
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Benchmark version
+      description: Include the release tag or artifact checksum.
+      placeholder: v2.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Data
+        - Reproduction
+        - Methodology
+        - Finding or interpretation
+        - Citation or documentation
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Show the relevant row, command output, calculation, or source.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected correction
+      description: Explain what should change and why.
+    validations:
+      required: true
