@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: mailto:support@depthfeed.com
+    about: Report security concerns privately rather than opening a public issue.
+  - name: Canonical benchmark report
+    url: https://depthfeed.com/arena/liquidity
+    about: Read the charts, complete methods, limitations, and release history.
