@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset or verifier, cite the canonical DepthFeed benchmark."
+title: "Prediction Market Liquidity Benchmark"
+type: dataset
+version: 2.0.0
+date-released: 2026-07-26
+authors:
+  - name: "DepthFeed Research"
+publisher: "DepthFeed"
+license: CC-BY-4.0
+repository-code: "https://github.com/vcorp-dev/prediction-market-liquidity-benchmark"
+url: "https://depthfeed.com/arena/liquidity"
+keywords:
+  - prediction markets
+  - liquidity
+  - order books
+  - Polymarket
+  - Kalshi
+  - Predict.fun
+  - Limitless
+

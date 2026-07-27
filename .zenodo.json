@@ -1,0 +1,30 @@
+{
+  "title": "Prediction Market Liquidity Benchmark",
+  "description": "A reproducible 30-day lifecycle-aligned BTC 15-minute order-book liquidity benchmark across Polymarket, Kalshi, Predict.fun via Binance Wallet, and Limitless.",
+  "creators": [
+    {
+      "name": "DepthFeed Research",
+      "affiliation": "DepthFeed"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "prediction markets",
+    "liquidity",
+    "order books",
+    "Polymarket",
+    "Kalshi",
+    "Predict.fun",
+    "Limitless"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://depthfeed.com/arena/liquidity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "upload_type": "dataset",
+  "access_right": "open"
+}
+

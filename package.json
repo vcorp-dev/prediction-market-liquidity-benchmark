@@ -1,0 +1,14 @@
+{
+  "name": "prediction-market-liquidity-benchmark",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Reproduce DepthFeed's 30-day Polymarket, Kalshi, Predict.fun, and Limitless order-book liquidity benchmark.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node reproduce.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
+

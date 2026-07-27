@@ -1,0 +1,5 @@
+rank,venue,qualifier,markets,lifecycle_observations,two_sided_rate,source_availability_rate,median_spread_cents,median_displayed_ask_depth_usd,fill_rate_100,median_slippage_100_cents,fill_rate_1000,median_slippage_1000_cents,fill_rate_10000,median_slippage_10000_cents
+1,Polymarket,,2880,8640,0.9736,0.9981,1,15906.83,0.9861,0.4695,0.9785,4.1858,0.797,26.4121
+2,Kalshi,,2880,8640,0.9762,0.9854,1,93459.04,0.9802,0,0.978,0.5821,0.9024,4.0356
+3,Predict.fun,via Binance Wallet,2880,8640,0.8961,0.9784,1,3179.48,0.9331,1.1124,0.8537,8.0803,0.0039,16.0164
+4,Limitless,,2880,8640,0.7933,0.8168,7,1037.92,0.7256,2.8006,0.6126,6.772,0.0275,0
